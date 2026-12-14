@@ -38,7 +38,6 @@
     /* Palette: the inferno colormap used to render depth maps; its wine end matches the portrait. */
     :root {
       color-scheme: light;
-      --strip-end: #F9B233;
       --bg: #F8F7F6;
       --ink: #1E1218;
       --muted: #5E5157;
@@ -73,7 +72,6 @@
 
     :root.theme-dark {
       color-scheme: dark;
-      --strip-end: #FCFFA4;
       --bg: #170F13;
       --ink: #F2ECEE;
       --muted: #B3A6AC;
@@ -93,7 +91,6 @@
     @media (prefers-color-scheme: dark) {
       :root:not(.theme-light) {
         color-scheme: dark;
-        --strip-end: #FCFFA4;
         --bg: #170F13;
         --ink: #F2ECEE;
         --muted: #B3A6AC;
@@ -198,7 +195,7 @@
     .depth-strip {
       height: 6px; width: min(100%, 24rem); margin: 1rem 0 1.25rem;
       border-radius: 3px;
-      background: linear-gradient(90deg, #000004 0%, #420A68 22%, #932667 44%, #DD513A 64%, #FCA50A 82%, var(--strip-end) 100%);
+      background: linear-gradient(90deg, #000004 0%, #160B39 10%, #420A68 20%, #6A176E 30%, #932667 40%, #BC3754 50%, #DD513A 60%, #F37819 70%, #FCA50A 80%, #F6D746 90%, #FCFFA4 100%);
     }
     .role { font-weight: 600; margin-bottom: 1.25rem; text-wrap: balance; }
     .facts {
