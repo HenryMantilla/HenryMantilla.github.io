@@ -7,8 +7,8 @@
   <meta name="description" content="Henry Darío Mantilla Claro is a computer vision researcher at CVAIL, Universidad Industrial de Santander, working on 3D depth estimation, Stereo-LiDAR fusion and self-supervised learning on echocardiogram video.">
   <link rel="canonical" href="https://henrymantilla.github.io/">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F6F7FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#14101F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F8F7F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#170F13" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Henry Darío Mantilla Claro, Computer Vision Researcher">
@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="615">
   <meta name="twitter:card" content="summary">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233B0F70'/%3E%3Crect x='6' y='23' width='20' height='3' rx='1.5' fill='%23FE9F6D'/%3E%3Ctext x='16' y='19' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='700' fill='%23FCFDBF'%3EHM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236E1A35'/%3E%3Crect x='6' y='23' width='20' height='3' rx='1.5' fill='%23FCA50A'/%3E%3Ctext x='16' y='19' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='700' fill='%23FCFFA4'%3EHM%3C/text%3E%3C/svg%3E">
 
   <!-- Apply a stored theme choice before first paint to avoid a flash. -->
   <script>
@@ -35,26 +35,26 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
 
   <style>
-    /* Palette: the magma colormap used to render depth maps. */
+    /* Palette: the inferno colormap used to render depth maps; its wine end matches the portrait. */
     :root {
-      --magma-end: #FECF92;
       color-scheme: light;
-      --bg: #F6F7FB;
-      --ink: #1A1530;
-      --muted: #5B5270;
-      --line: #DCD8E6;
-      --panel: #EEEBF5;
-      --violet: #3B0F70;
-      --magenta: #8C2981;
-      --coral: #DE4968;
-      --amber: #FE9F6D;
+      --strip-end: #F9B233;
+      --bg: #F8F7F6;
+      --ink: #1E1218;
+      --muted: #5E5157;
+      --line: #E2DBDD;
+      --panel: #F0EAEC;
+      --wine: #6E1A35;
+      --crimson: #A0283F;
+      --ember: #DD513A;
+      --gold: #FCA50A;
 
       /* Button tints: background, hover background, text, border */
-      --violet-bg: #E9E2F4; --violet-bg-hover: #DDD2EE; --violet-fg: #3B0F70; --violet-bd: #CDBFE6;
-      --coral-bg: #FBE2E7;  --coral-bg-hover: #F7CDD6;  --coral-fg: #9B1C3C;  --coral-bd: #DE4968;
-      --ink-bg: #E7E5EE;    --ink-bg-hover: #D9D6E3;    --ink-fg: #1A1530;    --ink-bd: #CFCBDB;
-      --amber-bg: #FFE8DA;  --amber-bg-hover: #FED6BF;  --amber-fg: #8A3A0E;  --amber-bd: #FE9F6D;
-      --outline-bd: #8A82A3;
+      --wine-bg: #F3E3E7;  --wine-bg-hover: #EBD2D9;  --wine-fg: #6E1A35;  --wine-bd: #DDBFC7;
+      --ember-bg: #FCE5DF; --ember-bg-hover: #F9D2C7; --ember-fg: #96290F; --ember-bd: #DD513A;
+      --ink-bg: #ECE8E9;   --ink-bg-hover: #E0DADC;   --ink-fg: #1E1218;   --ink-bd: #D4CDCF;
+      --gold-bg: #FEF0D6;  --gold-bg-hover: #FDE3B3;  --gold-fg: #6F4300;  --gold-bd: #FCA50A;
+      --outline-bd: #8E8186;
 
       --serif: "Newsreader", Georgia, "Times New Roman", serif;
       --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -72,42 +72,42 @@
     }
 
     :root.theme-dark {
-      --magma-end: #FCFDBF;
       color-scheme: dark;
-      --bg: #14101F;
-      --ink: #EDE9F6;
-      --muted: #A9A1BF;
-      --line: #2E2843;
-      --panel: #1E1930;
-      --violet: #C8B4F4;
-      --magenta: #E58ADA;
-      --coral: #FF8FA3;
-      --amber: #FFB98F;
-      --violet-bg: #2A1F45; --violet-bg-hover: #36285A; --violet-fg: #D7C8FB; --violet-bd: #4A3A75;
-      --coral-bg: #3A1626;  --coral-bg-hover: #4A1C30;  --coral-fg: #FF9FB1;  --coral-bd: #8A2D47;
-      --ink-bg: #252034;    --ink-bg-hover: #312B44;    --ink-fg: #EDE9F6;    --ink-bd: #3D3654;
-      --amber-bg: #3A2317;  --amber-bg-hover: #4A2D1E;  --amber-fg: #FFC4A3;  --amber-bd: #8A5233;
-      --outline-bd: #6E6589;
+      --strip-end: #FCFFA4;
+      --bg: #170F13;
+      --ink: #F2ECEE;
+      --muted: #B3A6AC;
+      --line: #33252B;
+      --panel: #22171C;
+      --wine: #F0A9BA;
+      --crimson: #F38BA0;
+      --ember: #FF9A85;
+      --gold: #FFC56B;
+      --wine-bg: #3A1A25;  --wine-bg-hover: #4A2230;  --wine-fg: #F7C3CF;  --wine-bd: #6A2E40;
+      --ember-bg: #3D1A12; --ember-bg-hover: #4D2218; --ember-fg: #FFB09E; --ember-bd: #8E3A26;
+      --ink-bg: #2A2025;   --ink-bg-hover: #362A30;   --ink-fg: #F2ECEE;   --ink-bd: #45363D;
+      --gold-bg: #3A2A0E;  --gold-bg-hover: #4A3612;  --gold-fg: #FFD48A;  --gold-bd: #8A6420;
+      --outline-bd: #7A6A71;
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not(.theme-light) {
-        --magma-end: #FCFDBF;
         color-scheme: dark;
-        --bg: #14101F;
-        --ink: #EDE9F6;
-        --muted: #A9A1BF;
-        --line: #2E2843;
-        --panel: #1E1930;
-        --violet: #C8B4F4;
-        --magenta: #E58ADA;
-        --coral: #FF8FA3;
-        --amber: #FFB98F;
-        --violet-bg: #2A1F45; --violet-bg-hover: #36285A; --violet-fg: #D7C8FB; --violet-bd: #4A3A75;
-        --coral-bg: #3A1626;  --coral-bg-hover: #4A1C30;  --coral-fg: #FF9FB1;  --coral-bd: #8A2D47;
-        --ink-bg: #252034;    --ink-bg-hover: #312B44;    --ink-fg: #EDE9F6;    --ink-bd: #3D3654;
-        --amber-bg: #3A2317;  --amber-bg-hover: #4A2D1E;  --amber-fg: #FFC4A3;  --amber-bd: #8A5233;
-        --outline-bd: #6E6589;
+        --strip-end: #FCFFA4;
+        --bg: #170F13;
+        --ink: #F2ECEE;
+        --muted: #B3A6AC;
+        --line: #33252B;
+        --panel: #22171C;
+        --wine: #F0A9BA;
+        --crimson: #F38BA0;
+        --ember: #FF9A85;
+        --gold: #FFC56B;
+        --wine-bg: #3A1A25;  --wine-bg-hover: #4A2230;  --wine-fg: #F7C3CF;  --wine-bd: #6A2E40;
+        --ember-bg: #3D1A12; --ember-bg-hover: #4D2218; --ember-fg: #FFB09E; --ember-bd: #8E3A26;
+        --ink-bg: #2A2025;   --ink-bg-hover: #362A30;   --ink-fg: #F2ECEE;   --ink-bd: #45363D;
+        --gold-bg: #3A2A0E;  --gold-bg-hover: #4A3612;  --gold-fg: #FFD48A;  --gold-bd: #8A6420;
+        --outline-bd: #7A6A71;
       }
     }
 
@@ -127,9 +127,9 @@
     img { display: block; max-width: 100%; height: auto; }
     abbr[title] { text-decoration: none; }
 
-    a { color: var(--violet); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-    a:hover { color: var(--magenta); }
-    :focus-visible { outline: 2px solid var(--magenta); outline-offset: 2px; border-radius: 4px; }
+    a { color: var(--wine); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+    a:hover { color: var(--crimson); }
+    :focus-visible { outline: 2px solid var(--crimson); outline-offset: 2px; border-radius: 4px; }
 
     .sr-only {
       position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -138,7 +138,7 @@
     .skip-link {
       position: absolute; left: 1rem; top: -3rem; z-index: 10;
       padding: 0.5rem 0.875rem; border-radius: 8px;
-      background: var(--violet-bg); color: var(--violet-fg); font-weight: 600;
+      background: var(--wine-bg); color: var(--wine-fg); font-weight: 600;
     }
     .skip-link:focus { top: 1rem; }
 
@@ -152,14 +152,14 @@
       padding-top: 0.875rem; padding-bottom: 0.875rem;
     }
     .site-name { font-weight: 700; color: var(--ink); text-decoration: none; }
-    .site-name:hover { color: var(--magenta); }
+    .site-name:hover { color: var(--crimson); }
     .site-nav { margin-left: auto; }
     .nav-list {
       display: flex; flex-wrap: wrap; column-gap: 1.25rem; row-gap: 0.25rem;
       padding: 0; list-style: none; font-size: 0.9375rem;
     }
     .nav-link { display: inline-block; padding: 0.5rem 0; color: var(--ink); text-decoration: none; }
-    .nav-link:hover { color: var(--magenta); text-decoration: underline; }
+    .nav-link:hover { color: var(--crimson); text-decoration: underline; }
 
     .theme-toggle {
       display: inline-flex; align-items: center; justify-content: center;
@@ -178,7 +178,7 @@
     .section-title {
       font-family: var(--serif); font-optical-sizing: auto;
       font-size: var(--step-2); font-weight: 500; line-height: 1.2;
-      color: var(--violet); margin-bottom: 1.5rem;
+      color: var(--wine); margin-bottom: 1.5rem;
     }
     .prose { max-width: var(--measure); }
     .prose + .prose { margin-top: 1rem; }
@@ -193,12 +193,12 @@
       font-family: var(--serif); font-optical-sizing: auto;
       font-size: clamp(2.075rem, 1.4rem + 2.6vw, var(--step-4));
       font-weight: 500; line-height: 1.1; letter-spacing: -0.01em;
-      color: var(--violet);
+      color: var(--wine);
     }
-    .magma {
+    .depth-strip {
       height: 6px; width: min(100%, 24rem); margin: 1rem 0 1.25rem;
       border-radius: 3px;
-      background: linear-gradient(90deg, #000004 0%, #3B0F70 22%, #8C2981 44%, #DE4968 64%, #FE9F6D 82%, var(--magma-end) 100%);
+      background: linear-gradient(90deg, #000004 0%, #420A68 22%, #932667 44%, #DD513A 64%, #FCA50A 82%, var(--strip-end) 100%);
     }
     .role { font-weight: 600; margin-bottom: 1.25rem; text-wrap: balance; }
     .facts {
@@ -222,14 +222,14 @@
       transition: background-color 0.15s ease, border-color 0.15s ease;
     }
     .btn svg { width: 16px; height: 16px; flex: none; }
-    .btn-paper, .btn-violet { background: var(--violet-bg); color: var(--violet-fg); border-color: var(--violet-bd); }
-    .btn-paper:hover, .btn-violet:hover { background: var(--violet-bg-hover); color: var(--violet-fg); }
-    .btn-arxiv { background: var(--coral-bg); color: var(--coral-fg); border-color: var(--coral-bd); }
-    .btn-arxiv:hover { background: var(--coral-bg-hover); color: var(--coral-fg); }
+    .btn-paper, .btn-wine { background: var(--wine-bg); color: var(--wine-fg); border-color: var(--wine-bd); }
+    .btn-paper:hover, .btn-wine:hover { background: var(--wine-bg-hover); color: var(--wine-fg); }
+    .btn-arxiv { background: var(--ember-bg); color: var(--ember-fg); border-color: var(--ember-bd); }
+    .btn-arxiv:hover { background: var(--ember-bg-hover); color: var(--ember-fg); }
     .btn-code, .btn-ink { background: var(--ink-bg); color: var(--ink-fg); border-color: var(--ink-bd); }
     .btn-code:hover, .btn-ink:hover { background: var(--ink-bg-hover); color: var(--ink-fg); }
-    .btn-project { background: var(--amber-bg); color: var(--amber-fg); border-color: var(--amber-bd); }
-    .btn-project:hover { background: var(--amber-bg-hover); color: var(--amber-fg); }
+    .btn-project { background: var(--gold-bg); color: var(--gold-fg); border-color: var(--gold-bd); }
+    .btn-project:hover { background: var(--gold-bg-hover); color: var(--gold-fg); }
     .btn-bib { background: transparent; color: var(--ink); border-color: var(--outline-bd); }
     .btn-bib:hover { background: var(--ink-bg); color: var(--ink); }
 
@@ -242,8 +242,8 @@
     .thumb { width: 160px; height: auto; border-radius: 8px; background: var(--panel); }
     .entry-body { max-width: var(--measure); }
     .entry-title { font-size: 1.1875rem; font-weight: 700; line-height: 1.35; color: var(--ink); }
-    .entry-title-link { color: var(--violet); text-decoration: none; }
-    .entry-title-link:hover { color: var(--magenta); text-decoration: underline; }
+    .entry-title-link { color: var(--wine); text-decoration: none; }
+    .entry-title-link:hover { color: var(--crimson); text-decoration: underline; }
     .authors { margin-top: 0.25rem; }
     .venue { font-style: italic; color: var(--muted); }
     .blurb { margin-top: 0.5rem; }
@@ -319,7 +319,7 @@
     <section class="hero" aria-labelledby="name">
       <div class="hero-text">
         <h1 class="name" id="name">Henry Darío Mantilla Claro</h1>
-        <div class="magma" aria-hidden="true"></div>
+        <div class="depth-strip" aria-hidden="true"></div>
         <p class="role">Computer Vision Researcher, <abbr title="Computer Vision and Artificial Intelligence Lab">CVAIL</abbr>, <a href="https://www.uis.edu.co/">Universidad Industrial de Santander</a></p>
 
         <p class="prose">I am a Computer Vision Researcher specializing in 3D depth perception and self-supervised medical video analysis. My 3D vision work spans monocular depth estimation, stereo matching, multi-view geometry, and multi-modal Stereo-LiDAR sensor fusion, combining geometric priors with modern deep learning architectures (Vision Transformers, Domain-Aware Attention, and Evidential Uncertainty).</p>
@@ -327,7 +327,7 @@
 
 
         <div class="btn-row">
-          <a class="btn btn-violet" href="mailto:henry2258401@correo.uis.edu.co">
+          <a class="btn btn-wine" href="mailto:henry2258401@correo.uis.edu.co">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
             Email
           </a>
